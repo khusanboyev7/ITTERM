@@ -1,0 +1,83 @@
+<h1 style="text-align: center">{{title}}</h1>
+
+<div id="container"></div>
+
+<script>
+  async function getDictionary() {
+    let accessToken = localStorage.getItem("accessToken");
+
+    if (!accessToken) return window.location.replace("/login");
+
+    const accessTokenExpTime = getTokenExpTime(accessToken);
+    if (accessTokenExpTime && new Date() >= accessTokenExpTime) {
+      accessToken = await refreshToken();
+      if (!accessToken) return;
+    }
+
+    try {
+      const response = await fetch("http://localhost:3333/api/dictionary", {
+        method: "GET",
+        headers: {
+          Authorization: `Bearer ${accessToken}`,
+          "Content-Type": "application/json",
+        },
+      });
+
+      const { data } = await response.json();
+      let output = '';
+      data.forEach((val) => {
+        output += `
+        <div class="card" style="width: 18rem; margin-bottom: 10px;">
+          <img src="https://cdn.textstudio.com/output/sample/normal/7/4/3/6/topic-logo-73-16347.png" class="card-img-top" alt="...">
+          <div class="card-body">
+            <p class="card-text">${val.dictionary_text}</p>
+            <button class="btn ${val.is_checked ? 'btn-success' : 'btn-danger'}">
+              ${val.is_checked ? "Active" : "Passive"}
+            </button>
+          </div>
+        </div>
+        `;
+      });
+
+      document.getElementById("container").innerHTML = output;
+    } catch (err) {
+      console.error("Error fetching dictionary:", err);
+    }
+  }
+
+  function getTokenExpTime(token) {
+    try {
+      const decoded = JSON.parse(atob(token.split(".")[1]));
+      if (decoded.exp) return new Date(decoded.exp * 1000);
+    } catch (_) {}
+    return null;
+  }
+
+  async function refreshToken() {
+    try {
+      const oldToken = localStorage.getItem("accessToken");
+      const res = await fetch("http://localhost:3333/api/author/refresh", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${oldToken}`,
+        },
+      });
+
+      const data = await res.json();
+      if (data.accessToken) {
+        localStorage.setItem("accessToken", data.accessToken);
+        return data.accessToken;
+      } else {
+        window.location.replace("/login");
+        return null;
+      }
+    } catch (error) {
+      console.log("Token refresh error:", error);
+      window.location.replace("/login");
+      return null;
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", getDictionary);
+</script>

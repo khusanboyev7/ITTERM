@@ -1,0 +1,321 @@
+2025-05-16T11:13:11.173Z [ITTERM] [31merror[39m: [31muncaughtException: c is not defined[39m
+[31mReferenceError: c is not defined[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:12:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:15:49.995Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:15:52.596Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:16:01.752Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:24:49.037Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:24:53.651Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:24:58.919Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:24:59.964Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:25:03.120Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:25:14.834Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:26:52.653Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:26:53.412Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:26:53.414Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:27:13.227Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:27:13.228Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:27:16.649Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:27:16.665Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:27:22.534Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T11:27:22.548Z [ITTERM] [31merror[39m: [31muncaughtException: Cannot access 'app' before initialization[39m
+[31mReferenceError: Cannot access 'app' before initialization[39m
+[31m    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:14:1)[39m
+[31m    at Module._compile (node:internal/modules/cjs/loader:1554:14)[39m
+[31m    at Object..js (node:internal/modules/cjs/loader:1706:10)[39m
+[31m    at Module.load (node:internal/modules/cjs/loader:1289:32)[39m
+[31m    at Function._load (node:internal/modules/cjs/loader:1108:12)[39m
+[31m    at TracingChannel.traceSync (node:diagnostics_channel:322:14)[39m
+[31m    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)[39m
+[31m    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)[39m
+[31m    at node:internal/main/run_main_module:36:49[39m
+2025-05-16T12:25:04.409Z [ITTERM!] error: uncaughtException: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+Error: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:16:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+2025-05-16T12:25:04.409Z [ITTERM!] error: uncaughtException: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+Error: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:16:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+2025-05-16T12:25:05.508Z [ITTERM!] error: uncaughtException: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+Error: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:16:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+2025-05-16T12:25:05.499Z [ITTERM!] error: uncaughtException: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+Error: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:16:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+2025-05-16T12:25:49.618Z [ITTERM!] error: uncaughtException: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+Error: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:16:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+2025-05-16T12:31:09.725Z [ITTERM!] error: uncaughtException: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+Error: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:16:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+2025-05-16T12:32:24.570Z [ITTERM!] error: uncaughtException: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+Error: Cannot find module './middlewares/loggers/request.logger'
+Require stack:
+- D:\N21\node.js\3-oylik\ITTERM\app.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (D:\N21\node.js\3-oylik\ITTERM\app.js:16:23)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
